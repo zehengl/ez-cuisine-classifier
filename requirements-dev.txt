@@ -2,7 +2,7 @@
 -r requirements-flask.txt
 fastai==2.8.12
 jupyterlab==4.6.6
-pandas==3.1.1
+pandas==3.1.2
 pip-check-updates==0.29.0
 torch
 torchvision
